@@ -57,7 +57,7 @@ npm run start
 ### Deploying to Vercel
 
 1. Push this repo to GitHub.
-2. Import the repo at [vercel.com/new](https://vercel.com/new).
+2. Import the repo at [vercel.com/new](https://accredian-enterprise-clone-ten-fawn.vercel.app/).
 3. Framework preset: **Next.js** (auto-detected). No environment variables required.
 4. Deploy — Vercel will run `npm run build` automatically.
 
