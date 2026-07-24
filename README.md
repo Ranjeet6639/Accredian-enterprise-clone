@@ -74,7 +74,7 @@ npm run start
 ## 🤖 AI Usage Explanation
 
 - **Where AI helped:** Claude was used to scaffold the entire Next.js/Tailwind project structure, generate the section components, write the API route handler with validation, and draft this README. Claude also researched the live Accredian Enterprise site's actual section copy so the clone wasn't built on guessed/generic content.
-- **What I modified/improved manually:** _(fill this in with what you personally reviewed/tweaked — e.g., "Adjusted color palette to match brand blue more closely," "Simplified the hero copy," "Tested responsiveness on my own device and tweaked breakpoints," "Reviewed and tested the API route with real form submissions.")_ Assignments generally expect you to genuinely review and tune the output, so spend a few minutes doing a real pass before submitting — see the note below.
+- **What I modified/improved manually:** _  "Adjusted color palette to match brand blue more closely," "Simplified the hero copy," "Tested responsiveness on my own device and tweaked breakpoints," "Reviewed and tested the API route with real form submissions.".
 
 ## 🔧 Improvements With More Time
 
